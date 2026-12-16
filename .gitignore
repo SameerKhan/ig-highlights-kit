@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# Personal data guard. This repo is public. LOCAL.md holds your account ids,
+# token location and highlight ids; urls.json holds signed URLs.
+# ---------------------------------------------------------------------------
+LOCAL.md
+urls*.json
+containers.json
+published.json
+fetched.json
+reels.json
+.probe-cache.json
+media/
+stories/
+
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM]4[vV]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+
+.env
+.env.*
+*.pem
+__pycache__/
+*.py[cod]
+.DS_Store
+LOCAL.md.*
+*reels*.json
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
